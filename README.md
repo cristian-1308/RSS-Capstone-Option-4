@@ -1,7 +1,5 @@
 # Radio Systems Security capstone, Option 4: encrypted telemetry
 
-**Better to read this in fullscreen mode**
-
 What TLS hides, what still leaks and what the IDS still sees. Everything runs inside the emulated Mininet-WiFi lab (10.0.0.0/24): no real radios, no real networks.
 
 |  Node  |  Address |                      Role                            |
