@@ -1,0 +1,37 @@
+===== date =====
+2026-12-16T21:15:31+02:00
+
+===== Ubuntu =====
+Description:	Ubuntu 24.04.5 LTS
+7.0.0-44-generic
+
+===== Mininet-WiFi =====
+VERSION = "2.7"
+git commit fa4a3060, Wed Oct 21 14:10:33 2026 -0300
+
+===== Mininet =====
+/usr/local/bin/mn:4: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  __import__('pkg_resources').run_script('mininet-wifi==2.7', 'mn')
+2.7
+
+===== Suricata =====
+This is Suricata version 7.0.3 RELEASE
+
+===== Python / OpenSSL =====
+Python 3.12.3
+OpenSSL 3.0.13 30 Jan 2024
+
+===== Open vSwitch =====
+ovs-vsctl (Open vSwitch) 3.3.9
+
+===== Server certificate =====
+subject=C = RO, O = RSS Lab, CN = rss-s4-lab-server
+notBefore=Dec 16 19:13:29 2026 GMT
+notAfter=Dec 16 19:13:29 2027 GMT
+X509v3 Subject Alternative Name: 
+    IP Address:10.0.0.2, DNS:rss-s4-lab-server
+
+===== Wazuh =====
+Not used by Option 4. Record the manager version from the Wazuh VM:
+sudo /var/ossec/bin/wazuh-control info
+Wazuh manager (Wazuh VM): v4.14.9, revision rc2

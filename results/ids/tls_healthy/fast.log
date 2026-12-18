@@ -1,0 +1,4 @@
+12/16/2026-21:42:44.218190  [**] [1:1004004:1] CAP COUNTER 10 connections [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.0.1:35458 -> 10.0.0.2:8443
+12/16/2026-21:42:44.228545  [**] [1:1004006:1] CAP COUNTER 10 records [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.0.1:35458 -> 10.0.0.2:8443
+12/16/2026-21:42:48.372654  [**] [1:1004004:1] CAP COUNTER 10 connections [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.0.1:35362 -> 10.0.0.2:8443
+12/16/2026-21:42:48.384279  [**] [1:1004006:1] CAP COUNTER 10 records [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.0.1:35362 -> 10.0.0.2:8443

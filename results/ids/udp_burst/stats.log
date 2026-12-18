@@ -1,0 +1,29 @@
+------------------------------------------------------------------------------------
+Date: 12/16/2026 -- 21:42:38 (uptime: 0d, 00h 00m 00s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+decoder.pkts                                  | Total                     | 70
+decoder.bytes                                 | Total                     | 8245
+decoder.ipv4                                  | Total                     | 70
+decoder.ethernet                              | Total                     | 70
+decoder.udp                                   | Total                     | 70
+decoder.avg_pkt_size                          | Total                     | 117
+decoder.max_pkt_size                          | Total                     | 118
+flow.total                                    | Total                     | 1
+flow.udp                                      | Total                     | 1
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 1
+detect.alert                                  | Total                     | 115
+detect.alerts_suppressed                      | Total                     | 26
+app_layer.flow.failed_udp                     | Total                     | 1
+flow.end.state.new                            | Total                     | 1
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9900
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+flow.recycler.recycled                        | Total                     | 1
+flow.recycler.queue_max                       | Total                     | 1
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7154304

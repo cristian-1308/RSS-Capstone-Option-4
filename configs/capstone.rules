@@ -1,0 +1,26 @@
+# Capstone Option 4 rules. Gateway 10.0.0.2, sensor sta1 = 10.0.0.1.
+
+# ---- BEFORE the change (UDP telemetry) ----
+# The supplied Session 3 rule, unchanged. It has only header fields and a rate
+# filter, so Suricata may evaluate it once per flow direction instead of per packet.
+alert udp 10.0.0.1 any -> 10.0.0.2 56830 (msg:"SDWN LAB IoT telemetry burst"; detection_filter:track by_src,count 25,seconds 2; classtype:attempted-dos; sid:1000004; rev:1;)
+# Same threshold, forced to run on every packet by the payload-size test.
+alert udp 10.0.0.1 any -> 10.0.0.2 56830 (msg:"CAP UDP burst, per packet"; dsize:>0; detection_filter:track by_src,count 25,seconds 2; sid:1004101; rev:1;)
+
+# ---- AFTER the change (TLS on 8443): rate detectors ----
+# Counts CONNECTIONS (one SYN each).
+alert tcp 10.0.0.1 any -> 10.0.0.2 8443 (msg:"CAP TLS connection burst"; flags:S; flow:to_server,stateless; detection_filter:track by_src,count 25,seconds 2; sid:1004003; rev:3;)
+# Counts TLS application-data RECORDS (TCP payload starting 17 03 03).
+alert tcp 10.0.0.1 any -> 10.0.0.2 8443 (msg:"CAP TLS record burst"; flow:to_server,established; dsize:>22; content:"|17 03 03|"; depth:3; detection_filter:track by_src,count 25,seconds 2; sid:1004005; rev:1;)
+
+# ---- counters, used to prove WHAT each rate rule counts (not detectors) ----
+# One alert per 10 connections.
+alert tcp 10.0.0.1 any -> 10.0.0.2 8443 (msg:"CAP COUNTER 10 connections"; flags:S; flow:to_server,stateless; threshold:type threshold,track by_src,count 10,seconds 300; sid:1004004; rev:1;)
+# One alert per 10 data-record segments.
+alert tcp 10.0.0.1 any -> 10.0.0.2 8443 (msg:"CAP COUNTER 10 records"; flow:to_server,established; dsize:>22; content:"|17 03 03|"; depth:3; threshold:type threshold,track by_src,count 10,seconds 300; sid:1004006; rev:1;)
+
+# ---- JSON payload signature: {"temp_c": 85.0}  ( |22| quote, |3A| colon, |20| space ) ----
+# Works on the plaintext UDP readings.
+alert udp 10.0.0.1 any -> 10.0.0.2 56830 (msg:"CAP JSON temp_c 85 in plaintext UDP"; content:"|22|temp_c|22 3A 20|85"; sid:1004011; rev:1;)
+# Same content on the TLS port: expected to stay silent.
+alert tcp 10.0.0.1 any -> 10.0.0.2 8443 (msg:"CAP JSON temp_c 85 on TLS port"; flow:to_server,established; content:"|22|temp_c|22 3A 20|85"; sid:1004012; rev:1;)

@@ -1,0 +1,10 @@
+run,capture,udp_datagrams,tls_connections,tls_data_records,1000004 UDP rate (course),"1004101 UDP rate, per packet",1004003 TLS connection rate,1004005 TLS record rate,1004004 counter 10 conn,1004006 counter 10 records,1004011 JSON 85 (UDP),1004012 JSON 85 (TLS port)
+4_udp_healthy,4_udp_healthy.pcap,20,0,0,0,0,0,0,0,0,0,0
+4_udp_burst,4_udp_burst.pcap,70,0,0,0,45,0,0,0,0,70,0
+4_tls_healthy,4_tls_healthy.pcap,0,19,20,0,0,0,0,2,2,0,0
+4_tls_burst,4_tls_burst.pcap,0,70,70,0,0,42,42,7,7,0,0
+4_tls_persistent,4_tls_persistent.pcap,0,1,70,0,0,0,45,0,7,0,0
+4_tls_burst_default,4_tls_burst.pcap,0,70,70,0,0,42,0,7,0,0,0
+4_tls_persistent_default,4_tls_persistent.pcap,0,1,70,0,0,0,0,0,0,0,0
+5_open_noisy,5_open_noisy.pcap,0,1,110,0,0,0,47,0,11,0,0
+5_shaped_noisy,5_shaped_noisy.pcap,0,1,160,0,0,0,0,0,16,0,0

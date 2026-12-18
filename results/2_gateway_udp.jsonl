@@ -1,0 +1,3 @@
+{"application_anomaly": false, "device": "RSSCAP_PLAIN_Cristian_Andrei", "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797449590.603}
+{"application_anomaly": false, "device": "RSSCAP_PLAIN_Cristian_Andrei", "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797449591.003}
+{"application_anomaly": false, "device": "RSSCAP_PLAIN_Cristian_Andrei", "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "ts": 1797449591.404}

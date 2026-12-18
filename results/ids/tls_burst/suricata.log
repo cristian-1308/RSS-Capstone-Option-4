@@ -1,0 +1,19 @@
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in USER mode
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: cpu: CPUs/cores online: 1
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: suricata: Setting engine mode to IDS mode by default
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: exception-policy: master exception-policy set to: auto
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: logopenfile: fast output device (regular) initialized: fast.log
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: logopenfile: stats output device (regular) initialized: stats.log
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: detect: 1 rule files processed. 8 rules successfully loaded, 0 rules failed, 0
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: detect: 8 signatures processed. 1 are IP-only rules, 4 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[25863 - W#01] 2026-12-16 21:42:59 Info: pcap: Starting file run for /home/mammoth/RSS/LAB Capstone/capstone_kit/capstone/./captures/4_tls_burst.pcap
+[25863 - W#01] 2026-12-16 21:42:59 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[25863 - W#01] 2026-12-16 21:42:59 Info: pcap: pcap file /home/mammoth/RSS/LAB Capstone/capstone_kit/capstone/./captures/4_tls_burst.pcap end of file reached (pcap err code 0)
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Notice: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Notice: suricata: Signal Received.  Stopping engine.
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: suricata: time elapsed 0.015s
+[25863 - W#01] 2026-12-16 21:42:59 Notice: pcap: read 1 file, 1400 packets, 260867 bytes
+[25862 - Suricata-Main] 2026-12-16 21:42:59 Info: counters: Alerts: 98

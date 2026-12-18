@@ -1,0 +1,5 @@
+GATEWAY READY on 10.0.0.2:8443 (TLS)
+{"application_anomaly": false, "device": "RSSCAP_TLS_Cristian_Andrei", "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797449591.921}
+{"application_anomaly": false, "device": "RSSCAP_TLS_Cristian_Andrei", "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797449592.337}
+{"application_anomaly": false, "device": "RSSCAP_TLS_Cristian_Andrei", "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797449592.751}
+GATEWAY STOPPED

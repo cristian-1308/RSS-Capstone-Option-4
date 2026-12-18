@@ -1,0 +1,10 @@
+# SID 1000002: SYN burst to non-SSH ports on the isolated victim station.
+# This counts packets, not distinct destination ports or confirmed scans.
+alert tcp 10.0.0.0/24 any -> 10.0.0.2 !22 (msg:"SDWN LAB SYN burst outside SSH"; flags:S; flow:stateless; threshold:type both, track by_src, count 20, seconds 10; classtype:network-scan; sid:1000002; rev:2;)
+# SID 1000001: repeated starts of TCP connections to SSH.
+# SSH authentication is encrypted; the server log proves actual failures.
+alert tcp 10.0.0.0/24 any -> 10.0.0.2 22 (msg:"SDWN LAB repeated SSH connection starts"; flags:S; flow:stateless; threshold:type both, track by_src, count 5, seconds 30; classtype:attempted-admin; sid:1000001; rev:2;)
+
+# Scenario 4: rate-based signature for one simulated IoT Wi-Fi sensor.
+# This detects >25 UDP packets in 2 seconds; it does NOT decode CoAP or prove compromise.
+alert udp 10.0.0.1 any -> 10.0.0.2 56830 (msg:"SDWN LAB IoT telemetry burst"; detection_filter:track by_src,count 25,seconds 2; classtype:attempted-dos; sid:1000004; rev:1;)

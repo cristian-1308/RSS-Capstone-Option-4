@@ -1,0 +1,13 @@
+GATEWAY READY on 10.0.0.2:8443 (TLS)
+{"application_anomaly": false, "device": "sensor-A", "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797451991.587}
+{"application_anomaly": false, "device": "sensor-A", "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797451992.64}
+{"application_anomaly": false, "device": "sensor-A", "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797451993.709}
+{"application_anomaly": false, "device": "sensor-A", "seq": 4, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797451994.78}
+{"application_anomaly": false, "device": "sensor-A", "seq": 5, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797451995.6}
+{"application_anomaly": true, "device": "sensor-A", "seq": 6, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls": "TLSv1.3", "ts": 1797451996.57}
+{"application_anomaly": true, "device": "sensor-A", "seq": 20, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls": "TLSv1.3", "ts": 1797451996.765}
+{"application_anomaly": true, "device": "sensor-A", "seq": 40, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls": "TLSv1.3", "ts": 1797451997.066}
+{"application_anomaly": true, "device": "sensor-A", "seq": 60, "src_ip": "10.0.0.1", "temp_c": 85.0, "tls": "TLSv1.3", "ts": 1797451997.365}
+{"application_anomaly": false, "device": "sensor-A", "seq": 80, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797452000.7}
+{"application_anomaly": false, "device": "sensor-A", "seq": 100, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797452020.599}
+GATEWAY STOPPED

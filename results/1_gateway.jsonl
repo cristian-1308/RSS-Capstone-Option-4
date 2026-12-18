@@ -1,0 +1,4 @@
+{"application_anomaly": false, "device": "sensor-A-Cristian_Andrei", "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797449529.166}
+{"application_anomaly": false, "device": "sensor-A-Cristian_Andrei", "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797449529.583}
+{"application_anomaly": false, "device": "sensor-A-Cristian_Andrei", "seq": 3, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797449530.001}
+{"error": "connection failed: SSLError: [SSL: TLSV1_ALERT_UNKNOWN_CA] tlsv1 alert unknown ca (_ssl.c:1001)", "src_ip": "10.0.0.1", "ts": 1797449530.511}

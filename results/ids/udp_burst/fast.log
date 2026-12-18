@@ -1,0 +1,115 @@
+12/16/2026-21:42:33.933608  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:33.949940  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:33.965181  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:33.980958  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:33.996658  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.011975  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.027318  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.042554  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.057950  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.073405  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.089275  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.104572  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.119998  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.136470  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.152054  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.167214  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.182818  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.198762  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.214487  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.229987  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.245707  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.261911  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.277560  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.295248  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.310458  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.325863  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.325863  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.341206  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.341206  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.356493  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.356493  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.371811  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.371811  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.387142  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.387142  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.402302  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.402302  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.417563  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.417563  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.433247  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.433247  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.449402  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.449402  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.464986  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.464986  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.480246  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.480246  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.495889  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.495889  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.511621  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.511621  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.527617  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.527617  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.542943  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.542943  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.559412  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.559412  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.574577  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.574577  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.589966  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.589966  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.606240  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.606240  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.621667  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.621667  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.637126  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.637126  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.653174  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.653174  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.669154  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.669154  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.684355  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.684355  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.699681  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.699681  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.715379  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.715379  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.730500  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.730500  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.746358  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.746358  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.762348  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.762348  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.778696  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.778696  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.794163  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.794163  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.809995  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.809995  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.825216  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.825216  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.840624  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.840624  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.856713  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.856713  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.872036  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.872036  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.891419  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.891419  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.902203  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.902203  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.917985  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.917985  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.934151  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.934151  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.949238  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.949238  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.965683  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.965683  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.980962  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.980962  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.996525  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:34.996525  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:35.011618  [**] [1:1004011:1] CAP JSON temp_c 85 in plaintext UDP [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830
+12/16/2026-21:42:35.011618  [**] [1:1004101:1] CAP UDP burst, per packet [**] [Classification: (null)] [Priority: 3] {UDP} 10.0.0.1:41383 -> 10.0.0.2:56830

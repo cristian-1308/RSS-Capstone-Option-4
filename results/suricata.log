@@ -1,0 +1,12 @@
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in SYSTEM mode
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Info: cpu: CPUs/cores online: 1
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Info: suricata: Running suricata under test mode
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Info: suricata: Setting engine mode to IDS mode by default
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Info: exception-policy: master exception-policy set to: auto
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Info: logopenfile: fast output device (regular) initialized: fast.log
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Info: logopenfile: stats output device (regular) initialized: stats.log
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Info: detect: 1 rule files processed. 8 rules successfully loaded, 0 rules failed, 0
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Info: detect: 8 signatures processed. 1 are IP-only rules, 4 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[25600 - Suricata-Main] 2026-12-16 21:42:18 Notice: suricata: Configuration provided was successfully loaded. Exiting.

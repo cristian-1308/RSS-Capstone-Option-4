@@ -1,0 +1,18 @@
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in USER mode
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: cpu: CPUs/cores online: 1
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: suricata: Setting engine mode to IDS mode by default
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: exception-policy: master exception-policy set to: auto
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: logopenfile: fast output device (regular) initialized: fast.log
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: logopenfile: stats output device (regular) initialized: stats.log
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: detect: 1 rule files processed. 8 rules successfully loaded, 0 rules failed, 0
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: detect: 8 signatures processed. 1 are IP-only rules, 4 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[28017 - W#01] 2026-12-16 22:15:20 Info: pcap: Starting file run for /home/mammoth/RSS/LAB Capstone/capstone_kit/capstone/./captures/5_shaped_noisy.pcap
+[28017 - W#01] 2026-12-16 22:15:20 Info: pcap: pcap file /home/mammoth/RSS/LAB Capstone/capstone_kit/capstone/./captures/5_shaped_noisy.pcap end of file reached (pcap err code 0)
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Notice: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Notice: suricata: Signal Received.  Stopping engine.
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: suricata: time elapsed 0.015s
+[28017 - W#01] 2026-12-16 22:15:20 Notice: pcap: read 1 file, 501 packets, 84151 bytes
+[28016 - Suricata-Main] 2026-12-16 22:15:20 Info: counters: Alerts: 16

@@ -1,0 +1,9 @@
+{"application_anomaly": false, "client_cn": "sensor-A", "device": "sensor-A", "seq": 1, "src_ip": "10.0.0.1", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451396.845}
+{"application_anomaly": false, "client_cn": "sensor-A", "device": "sensor-A", "seq": 2, "src_ip": "10.0.0.1", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451397.277}
+{"application_anomaly": false, "client_cn": "sensor-A", "device": "sensor-A", "seq": 3, "src_ip": "10.0.0.1", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451397.743}
+{"application_anomaly": false, "client_cn": "sensor-B", "device": "sensor-B", "seq": 1, "src_ip": "10.0.0.3", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451398.335}
+{"application_anomaly": false, "client_cn": "sensor-B", "device": "sensor-B", "seq": 2, "src_ip": "10.0.0.3", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451398.762}
+{"application_anomaly": false, "client_cn": "sensor-B", "device": "sensor-B", "seq": 3, "src_ip": "10.0.0.3", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451399.178}
+{"error": "connection failed: SSLError: [SSL: PEER_DID_NOT_RETURN_A_CERTIFICATE] peer did not return a certificate (_ssl.c:1001)", "src_ip": "10.0.0.3", "ts": 1797451399.688}
+{"error": "connection failed: SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1001)", "src_ip": "10.0.0.3", "ts": 1797451399.758}
+{"client_cn": "sensor-B", "device": "sensor-A", "error": "identity mismatch: certificate does not name this device", "src_ip": "10.0.0.3", "ts": 1797451399.833}

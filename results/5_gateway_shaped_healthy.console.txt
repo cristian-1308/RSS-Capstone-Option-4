@@ -1,0 +1,16 @@
+GATEWAY READY on 10.0.0.2:8443 (TLS)
+{"application_anomaly": false, "device": "sensor-A", "seq": 1, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797452035.356}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452035.572}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452035.822}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452036.072}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452036.322}
+{"application_anomaly": false, "device": "sensor-A", "seq": 2, "src_ip": "10.0.0.1", "temp_c": 22.0, "tls": "TLSv1.3", "ts": 1797452036.574}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452040.072}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452045.073}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452050.072}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452055.073}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452060.072}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452065.074}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452070.072}
+{"device": "sensor-A", "dummy": true, "src_ip": "10.0.0.1", "ts": 1797452075.072}
+GATEWAY STOPPED

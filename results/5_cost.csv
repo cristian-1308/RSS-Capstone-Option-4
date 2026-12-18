@@ -1,0 +1,5 @@
+case,capture,timing_file,readings_delivered,dummy_records,records_on_wire,record_sizes,records_per_s,peak_records_in_1s,wire_bytes,duration_s,bytes_per_s,latency_ms_median,latency_ms_p95,latency_ms_max,anomalous_latency_ms_max,max_packet_gap_s
+open_healthy,5_open_healthy.pcap,5_open_healthy.csv,40,0,40,98 99,0.99,2,16435,40.0,411,3.7,5.8,28.5,-,1.07
+open_noisy,5_open_noisy.pcap,5_open_noisy.csv,110,0,110,98 99 100,2.78,68,34381,40.0,859,3.6,4.6,21.0,4.6,1.07
+shaped_healthy,5_shaped_healthy.pcap,5_shaped_healthy.csv,40,120,160,279,4.0,5,84031,39.8,2114,118.6,233.8,244.2,-,0.26
+shaped_noisy,5_shaped_noisy.pcap,5_shaped_noisy.csv,110,50,160,279,4.0,5,84151,39.8,2116,6879.2,15529.4,16584.6,16468.9,0.26

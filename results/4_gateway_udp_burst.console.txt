@@ -1,0 +1,11 @@
+GATEWAY READY on 10.0.0.2:56830
+{"application_anomaly": true, "device": "sensor-A", "seq": 1, "src_ip": "10.0.0.1", "temp_c": 85.0, "ts": 1797450153.934}
+{"application_anomaly": true, "device": "sensor-A", "seq": 2, "src_ip": "10.0.0.1", "temp_c": 85.0, "ts": 1797450153.95}
+{"application_anomaly": true, "device": "sensor-A", "seq": 3, "src_ip": "10.0.0.1", "temp_c": 85.0, "ts": 1797450153.965}
+{"application_anomaly": true, "device": "sensor-A", "seq": 4, "src_ip": "10.0.0.1", "temp_c": 85.0, "ts": 1797450153.981}
+{"application_anomaly": true, "device": "sensor-A", "seq": 5, "src_ip": "10.0.0.1", "temp_c": 85.0, "ts": 1797450153.997}
+{"application_anomaly": true, "device": "sensor-A", "seq": 6, "src_ip": "10.0.0.1", "temp_c": 85.0, "ts": 1797450154.012}
+{"application_anomaly": true, "device": "sensor-A", "seq": 20, "src_ip": "10.0.0.1", "temp_c": 85.0, "ts": 1797450154.23}
+{"application_anomaly": true, "device": "sensor-A", "seq": 40, "src_ip": "10.0.0.1", "temp_c": 85.0, "ts": 1797450154.543}
+{"application_anomaly": true, "device": "sensor-A", "seq": 60, "src_ip": "10.0.0.1", "temp_c": 85.0, "ts": 1797450154.857}
+GATEWAY STOPPED

@@ -1,0 +1,53 @@
+
+===== 1. sensor-A with its own certificate (sta1): accepted =====
+TLS_VERIFIED=True
+TLS_VERSION=TLSv1.3
+TLS_CIPHER=TLS_AES_256_GCM_SHA384
+SENT 3 readings and 0 dummy records from sensor-A to 10.0.0.2:8443 over TLS 1.3
+
+===== 2. sensor-B with its own certificate (sta3): accepted =====
+TLS_VERIFIED=True
+TLS_VERSION=TLSv1.3
+TLS_CIPHER=TLS_AES_256_GCM_SHA384
+SENT 3 readings and 0 dummy records from sensor-B to 10.0.0.2:8443 over TLS 1.3
+
+===== 3. no client certificate: refused =====
+TLS_VERIFIED=True
+TLS_VERSION=TLSv1.3
+TLS_CIPHER=TLS_AES_256_GCM_SHA384
+ERROR: record not delivered: SSLError: [SSL: TLSV13_ALERT_CERTIFICATE_REQUIRED] tlsv13 alert certificate required (_ssl.c:2571)
+SENT 0 readings and 0 dummy records from sensor-B to 10.0.0.2:8443 over TLS 1.3
+
+===== 4. self-made certificate that says sensor-A: refused =====
+TLS_VERIFIED=True
+TLS_VERSION=TLSv1.3
+TLS_CIPHER=TLS_AES_256_GCM_SHA384
+ERROR: record not delivered: SSLError: [SSL: TLSV1_ALERT_UNKNOWN_CA] tlsv1 alert unknown ca (_ssl.c:2571)
+SENT 0 readings and 0 dummy records from sensor-A to 10.0.0.2:8443 over TLS 1.3
+
+===== 5. valid sensor-B certificate claiming to be sensor-A: refused by the name check =====
+TLS_VERIFIED=True
+TLS_VERSION=TLSv1.3
+TLS_CIPHER=TLS_AES_256_GCM_SHA384
+ERROR: record not delivered: ConnectionError: gateway answered b'REJECT identity\n'
+SENT 0 readings and 0 dummy records from sensor-A to 10.0.0.2:8443 over TLS 1.3
+
+===== gateway log =====
+{"application_anomaly": false, "client_cn": "sensor-A", "device": "sensor-A", "seq": 1, "src_ip": "10.0.0.1", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451396.845}
+{"application_anomaly": false, "client_cn": "sensor-A", "device": "sensor-A", "seq": 2, "src_ip": "10.0.0.1", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451397.277}
+{"application_anomaly": false, "client_cn": "sensor-A", "device": "sensor-A", "seq": 3, "src_ip": "10.0.0.1", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451397.743}
+{"application_anomaly": false, "client_cn": "sensor-B", "device": "sensor-B", "seq": 1, "src_ip": "10.0.0.3", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451398.335}
+{"application_anomaly": false, "client_cn": "sensor-B", "device": "sensor-B", "seq": 2, "src_ip": "10.0.0.3", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451398.762}
+{"application_anomaly": false, "client_cn": "sensor-B", "device": "sensor-B", "seq": 3, "src_ip": "10.0.0.3", "temp_c": 23.0, "tls": "TLSv1.3", "ts": 1797451399.178}
+{"error": "connection failed: SSLError: [SSL: PEER_DID_NOT_RETURN_A_CERTIFICATE] peer did not return a certificate (_ssl.c:1001)", "src_ip": "10.0.0.3", "ts": 1797451399.688}
+{"error": "connection failed: SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1001)", "src_ip": "10.0.0.3", "ts": 1797451399.758}
+{"client_cn": "sensor-B", "device": "sensor-A", "error": "identity mismatch: certificate does not name this device", "src_ip": "10.0.0.3", "ts": 1797451399.833}
+
+===== MAC addresses, the identity the Session 3 quarantine uses =====
+sta1-wlan0       UP             02:00:00:00:00:00 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+sta3-wlan0       UP             02:00:00:00:02:00 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+
+===== source MAC addresses anyone can read on the radio (6_mtls_radio.pcap) =====
+     68 SA:02:00:00:00:00:00
+    164 SA:02:00:00:00:01:00
+    118 SA:02:00:00:00:02:00

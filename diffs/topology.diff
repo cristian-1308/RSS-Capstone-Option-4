@@ -1,0 +1,47 @@
+--- "/home/mammoth/RSS/LAB Capstone/capstone_kit/capstone/originals/topology_open.py"	2026-12-16 20:04:24.000000000 +0200
++++ "/home/mammoth/RSS/LAB Capstone/capstone_kit/capstone/topology_capstone.py"	2026-12-16 20:04:24.000000000 +0200
+@@ -1,12 +1,13 @@
+ #!/usr/bin/env python3
+ """
+ Radio Systems Security - Session 4
+-Open (unencrypted) Wi-Fi topology for Scenarios 1 and 2.
++Capstone copy of the Session 4 open topology, with a second sensor (sta3).
+ 
+     ap1   : Open vSwitch access point, SSID "RSS-S4-OPEN", no link encryption.
+             Runs standalone (no external controller / no POX needed).
+     sta1  : 10.0.0.1/8  (client / sender)
+     sta2  : 10.0.0.2/8  (server / receiver, capture point)
++    sta3  : 10.0.0.3/8  (second sensor, added for the capstone)
+ 
+ Start with:
+     sudo env PYTHONPATH=/opt/mininet-wifi "$HOME/mininet-wifi-venv/bin/python" \
+@@ -44,6 +45,7 @@
+         failMode="standalone", position="50,50,0")
+     sta1 = net.addStation("sta1", ip="10.0.0.1/8", position="30,50,0")
+     sta2 = net.addStation("sta2", ip="10.0.0.2/8", position="70,50,0")
++    sta3 = net.addStation("sta3", ip="10.0.0.3/8", position="50,60,0")
+ 
+     net.setPropagationModel(model="logDistance", exp=3)
+ 
+@@ -56,10 +58,10 @@
+ 
+     # Mininet-WiFi does not verify that the stations joined the access point.
+     # Check it (and repair it if needed) before anyone types a command.
+-    usable = wlan_health.verify(ap1, [sta1, sta2], SSID, channel=CHANNEL)
++    usable = wlan_health.verify(ap1, [sta1, sta2, sta3], SSID, channel=CHANNEL)
+ 
+     if usable is not False:
+-        info("*** Open WLAN ready: sta1=10.0.0.1  sta2=10.0.0.2  ssid=%s\n" % SSID)
++        info("*** Open WLAN ready: sta1=10.0.0.1  sta2=10.0.0.2  sta3=10.0.0.3  ssid=%s\n" % SSID)
+     if not check_only:
+         CLI(net)
+ 
+@@ -69,7 +71,7 @@
+ 
+ 
+ if __name__ == "__main__":
+-    parser = argparse.ArgumentParser(description="Session 4 open Wi-Fi topology")
++    parser = argparse.ArgumentParser(description="Capstone open Wi-Fi topology")
+     parser.add_argument("--check", action="store_true",
+                         help="start the WLAN, run the start-up check, then stop")
+     args = parser.parse_args()
